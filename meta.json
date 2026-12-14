@@ -1,0 +1,87 @@
+{
+ "flows": [
+  {
+   "channel": "Apple Ads",
+   "ad": "fraction / calculator",
+   "headline": "Feet, inches and fractions. Add them like plain numbers.",
+   "paywall_opens_on": "Your rafters and cut lists, free for 14 days, with Today, Day 13 and Day 14 as a timeline",
+   "note": "search ad on the term that matches the subtitle “Feet Inch Fraction Calculator”; here they add 17' 8-3/4\" + 5' 3-1/2\" = 23' 0-1/4\" before any price"
+  },
+  {
+   "channel": "App Store page",
+   "ad": "Skip the Math With Built-In Solutions",
+   "headline": "Skip the math. Rafters, stairs and studs in a few keys.",
+   "paywall_opens_on": "Rated 4.8 by the pros who frame: 41,058 ratings and a carpenter’s 5-star review above the plans",
+   "note": "listing screenshot 4 (rafter systems, stair layouts); here an 8/12 rafter on a 12' run comes to 14' 5-1/16\" before any price"
+  },
+  {
+   "channel": "App Store page",
+   "ad": "Time-Saving Estimates Prevent Costly Waste",
+   "headline": "Time-saving estimates. Order the concrete you need, not more.",
+   "paywall_opens_on": "their result (1.48 CU YD), then Ask CMPro, Materials Mode and EZ Calcs above the plans",
+   "note": "listing screenshot 7 (blocks and footing numbers); here a 20' footing comes to 1.48 cubic yards before any price"
+  }
+ ],
+ "today": {
+  "text": "every install swipes four “WELCOME!” screens (free trial, two reviews, three trade magazines, what the subscription includes), then a hard paywall over the calculator, “Trusted by Over 2 Million Pros and Educators Since 1986”, with no question and no calculation first",
+  "source": "ScreensDesign recording, October 2026"
+ },
+ "prices": {
+  "yearly": "$39.99",
+  "monthly": "$4.99",
+  "per_month_on_yearly": "$3.33",
+  "saving": "33%",
+  "trial": "14 days",
+  "source": "US App Store in-app purchases (1 Year Full Access, 1 Month Full Access); the 14-day trial from the listing, the paywall and the purchase sheet"
+ },
+ "asks": [
+  "What do you figure most?",
+  "What’s on your list today?",
+  "What are you pouring?"
+ ],
+ "paywall": {
+  "headline": "Your rafters and cut lists, free for 14 days",
+  "uses_answers": true
+ },
+ "rebuild": "each source opens its own first launch: the source’s promise first, one question about their work, one real calculation on their own keys before any price, and the same two plans with the trial timeline, trade proof or what’s new beside them",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Ask what they figure, and say it back",
+   "screen": "One question",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 2,
+   "title": "One real calculation before the paywall",
+   "screen": "First calculation",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 3,
+   "title": "Your 4.8 stars and their trade’s words, by the button",
+   "screen": "Paywall",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 4,
+   "title": "Show the 14 free days as a timeline",
+   "screen": "Paywall",
+   "outcome": "CR +8–15%"
+  },
+  {
+   "n": 5,
+   "title": "Name what’s new: Ask CMPro, Materials Mode, EZ Calcs",
+   "screen": "Paywall",
+   "outcome": "CR +5–10%"
+  }
+ ],
+ "outcome": {
+  "purchases": "+10–20%"
+ },
+ "languages": [
+  "en",
+  "es"
+ ],
+ "liveUrl": "https://eddieatadapty.github.io/construction-master-pro-flow-rebuild/"
+}
